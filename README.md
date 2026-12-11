@@ -1,6 +1,6 @@
 # Muhammed Enes BALCI
 
-Software engineer interested in embedded systems and artificial intelligence.
+Software engineer focused on systems development in C and C++.
 
 ### Languages & tools
 
