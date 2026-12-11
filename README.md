@@ -1,15 +1,17 @@
-<h1 align="center">Muhammed Enes BALCI</h1>
+# Muhammed Enes BALCI
 
-<p align="center">
-  <strong>Software Engineer</strong><br />
-  Interested in embedded systems and artificial intelligence.
-</p>
+Software engineer interested in embedded systems and artificial intelligence.
 
-<p align="center">
-  <a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a>
-  <a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a>
-  <a href="https://www.oracle.com/java/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
-  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-</p>
+### Featured project
 
-<p align="center"><a href="https://www.linkedin.com/in/muhammedenesbalci">LinkedIn</a></p>
+**[TLOG Viewer](https://github.com/muhammedenesbalci/tlog-viewer)**  
+A C++ and Qt Quick desktop app for exploring MAVLink flight logs. Scrub through a recording to follow the flight path on the map or inspect the active packet in the raw data view.
+
+### Languages
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-004482?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-B33B24?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
+
+[Connect on LinkedIn](https://www.linkedin.com/in/muhammedenesbalci)
